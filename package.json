@@ -1,0 +1,39 @@
+{
+  "name": "data-takedown",
+  "version": "0.1.0",
+  "description": "Self-hosted CLI tool for automated CCPA/GDPR data broker removal requests",
+  "type": "module",
+  "bin": {
+    "takedown": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "start": "node dist/cli.js"
+  },
+  "dependencies": {
+    "@browserbasehq/stagehand": "^3.0.8",
+    "@inquirer/prompts": "^8.2.0",
+    "@napi-rs/keyring": "^1.2.0",
+    "better-sqlite3": "^11.0.0",
+    "chalk": "^5.3.0",
+    "cli-table3": "^0.6.0",
+    "commander": "^12.0.0",
+    "dotenv": "^16.4.0",
+    "imapflow": "^1.0.0",
+    "inquirer": "^9.2.0",
+    "mailparser": "^3.7.0",
+    "nodemailer": "^6.9.0",
+    "ora": "^8.0.0",
+    "yaml": "^2.4.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.0",
+    "@types/mailparser": "^3.4.6",
+    "@types/node": "^22.0.0",
+    "@types/nodemailer": "^6.4.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.0"
+  }
+}
